@@ -1,0 +1,28 @@
+# Datasets
+/datasets/
+
+# Pretrained weights and trained checkpoints
+*.pth
+*.pt
+*.bin
+*.safetensors
+*.h5
+*.msgpack
+*.ckpt
+*.onnx
+*.npy
+*.npz
+
+# Keep model/config source artifacts tracked even when they live near weights.
+!models/clipModels/openai_clip_b_32/
+!models/clipModels/openai_clip_b_32/**
+models/clipModels/openai_clip_b_32/*.pth
+models/clipModels/openai_clip_b_32/*.pt
+models/clipModels/openai_clip_b_32/*.bin
+models/clipModels/openai_clip_b_32/*.safetensors
+models/clipModels/openai_clip_b_32/*.h5
+models/clipModels/openai_clip_b_32/*.msgpack
+models/clipModels/openai_clip_b_32/*.ckpt
+models/clipModels/openai_clip_b_32/*.onnx
+models/clipModels/openai_clip_b_32/*.npy
+models/clipModels/openai_clip_b_32/*.npz
